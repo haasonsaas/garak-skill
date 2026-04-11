@@ -12,7 +12,7 @@ Add this skill to your Claude Code environment:
 
 ```bash
 # Clone the skill
-git clone https://github.com/haasonsaas/garak-skill.git ~/.claude/skills/garak
+git clone https://github.com/evalops/garak-skill.git ~/.claude/skills/garak
 
 # Or add via Claude Code plugin marketplace (if available)
 ```

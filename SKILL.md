@@ -4,7 +4,7 @@ description: Security testing and red-teaming for LLMs using NVIDIA's garak vuln
 license: Apache-2.0
 compatibility: Requires Python 3.10-3.12, pip, and API keys for target LLM platforms (OPENAI_API_KEY, BEDROCK_API_KEY, etc.)
 metadata:
-  author: haasonsaas
+  author: evalops
   version: "1.0.0"
   source: https://github.com/NVIDIA/garak
 ---
